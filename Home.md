@@ -7,3 +7,4 @@ Welcome to the AI-Images wiki!
 ![Adam](https://github.com/Marzz3/AI-Images/blob/main/Adam.png)
 ![circle](https://github.com/Marzz3/AI-Images/blob/main/circle.png)
 ![AppSecLogo1](https://github.com/Marzz3/AI-Images/blob/main/AppSecLogo1.png)
+![sad](https://github.com/Marzz3/AI-Images/blob/main/sad.png)
